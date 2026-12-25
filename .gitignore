@@ -12,4 +12,6 @@ docs/site/
 data/**
 LocalPreferences.toml
 .CondaPkg/
+.claude/
+.gitnexus/
 Artifacts.toml
