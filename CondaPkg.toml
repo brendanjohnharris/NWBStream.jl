@@ -2,7 +2,7 @@
 aiohttp = ""
 fsspec = ""
 requests = ""
-python = "<3.11"
+python = "<3.15" # h5py 3.16.0 has no wheel for 3.15
 
 [pip.deps]
 pynwb = "<3"
